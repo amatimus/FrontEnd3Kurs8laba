@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторна робота №8: верстка сайту Quantum за зразком (варіант 5)">
+    <title>Сєчко Юліан Миколайович, ІК-42, ЛР-8, варіант 5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ 1. Шапка + hero ============ -->
+<section class="hero" id="home">
+    <header class="nav">
+        <a class="logo" href="#home">Quantum<span>.</span></a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Меню">
+        <label for="nav-toggle" class="burger" aria-hidden="true"><i></i><i></i><i></i></label>
+        <nav class="menu">
+            <a class="active" href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="social" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2"/></svg>
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7C8.4 8.7 5.4 7 3.4 4.5a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.6.2-1.2.2-1.8.1.5 1.6 2 2.8 3.8 2.9A8.3 8.3 0 0 1 2 18.3 11.6 11.6 0 0 0 8.3 20c7.5 0 11.7-6.4 11.4-12.1.8-.6 1.7-1.300 2.300-2z"/></svg>
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6.500c0-.7.2-1 1.200-1H17V2h-2.600C11.600 2 10 3.600 10 6v2H8v3.500h2V22h4v-10.500h2.600L17 8z"/></svg>
+        </div>
+    </header>
+
+    <div class="hero-text">
+        <h1>Design is not just what it looks like and how it feels. Design is how it works.</h1>
+        <div class="mini-features" id="features">
+            <div>
+                <svg class="ico-teal" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
+                <h3>Creative</h3>
+                <p>For far away, behind the word mountains, far from the countries.</p>
+            </div>
+            <div>
+                <svg class="ico-teal" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.500"/><circle cx="12" cy="12" r="3.500" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5.500 5.500l4 4m5 5l4 4m0-13l-4 4m-5 5l-4 4" stroke="currentColor" stroke-width="2.500"/></svg>
+                <h3>Design</h3>
+                <p>For far away, behind the word mountains, far from the countries.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-photo">
+        <img src="img/hero.jpg" alt="Ноутбук біля вікна">
+        <div class="hero-box">
+            <svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="1.500" d="M3 21V9l7-4v16M10 21V3l11 5v13M3 21h18M6 12h1m-1 3h1m-1 3h1m6-9h2m-2 3h2m-2 3h2"/></svg>
+            <h3>Modern Design</h3>
+            <p>For far away, behind the word mountains, far from the countries.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============ 2. About us (1) ============ -->
+<section class="about1" id="services">
+    <div class="wrap">
+        <p class="label">About us</p>
+        <h2 class="serif-title">Far far away, behind the word mountains, far from the countries .</h2>
+        <div class="about-grid">
+            <div class="about-main">
+                <div class="circle"><svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="1.500" d="M4 20h16M6 20v-6h3v6m2 0V9h3v11m2 0V5h3v15"/></svg></div>
+                <h4>Years of Experience</h4>
+                <p>For far away, behind the word mountains, far from the countries.</p>
+                <h4 class="years">We Have been in the industry for <b>15</b> years</h4>
+            </div>
+            <div class="about-item">
+                <div class="circle"><svg viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="9" fill="none" stroke="#fff" stroke-width="1.500"/><path d="M3 18h18" stroke="#fff" stroke-width="1.500"/></svg></div>
+                <h4>Innovative</h4>
+                <p>For far away, behind the word mountains, far from the countries.</p>
+            </div>
+            <div class="about-item">
+                <div class="circle"><svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="1" fill="#fff"/><path d="M9 11V8a3 3 0 0 1 6 0v3" fill="none" stroke="#fff" stroke-width="1.500"/></svg></div>
+                <h4>Solutions</h4>
+                <p>For far away, behind the word mountains, far from the countries.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ 3. Колаж зображень ============ -->
+<section class="collage">
+    <img class="c1" src="img/office2.jpg" alt="Офіс">
+    <img class="c2" src="img/plant.jpg" alt="Рослина">
+    <img class="c3" src="img/office.jpg" alt="Відкритий офіс">
+    <img class="c4" src="img/desk.jpg" alt="Робочий стіл">
+    <img class="c5" src="img/laptop.jpg" alt="Ноутбук">
+</section>
+
+<!-- ============ 4. Pricing ============ -->
+<section class="pricing" id="pricing">
+    <div class="wrap">
+        <p class="label">Pricing for all</p>
+        <h2 class="serif-title">Far far away, behind the word mountains, far from the countries .</h2>
+        <div class="plans">
+            <article class="plan plan-free">
+                <h3>Free</h3>
+                <p class="cost">$0.00</p>
+                <ul><li>Basic Support</li><li>Migration Support</li><li>Dedicated Technical Support</li><li>Services</li></ul>
+                <a class="btn" href="#contact">Get started</a>
+            </article>
+            <article class="plan plan-premium">
+                <h3>Premium</h3>
+                <p class="cost">$99.00</p>
+                <ul><li>Basic Support</li><li>Migration Support</li><li>Dedicated Technical Support</li><li>Services</li></ul>
+                <a class="btn" href="#contact">Get started</a>
+            </article>
+            <article class="plan plan-enterprise">
+                <h3>Enterprise</h3>
+                <p class="cost">$180.00</p>
+                <ul><li>Basic Support</li><li>Migration Support</li><li>Dedicated Technical Support</li><li>Services</li></ul>
+                <a class="btn" href="#contact">Get started</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============ 5. About us (2) ============ -->
+<section class="about2" id="about">
+    <div class="wrap about2-grid">
+        <div>
+            <p class="label">About us</p>
+            <h2 class="serif-title left">Far far away, behind the word mountains, far from the countries .</h2>
+        </div>
+        <div class="about-item">
+            <div class="circle"><svg viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="1.500" d="M4 20h16M6 20v-6h3v6m2 0V9h3v11m2 0V5h3v15"/></svg></div>
+            <h4>Creativity</h4>
+            <p>For far away, behind the word mountains, far from the countries.</p>
+        </div>
+        <div class="about-item">
+            <div class="circle"><svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="1" fill="#fff"/><path d="M9 11V8a3 3 0 0 1 6 0v3" fill="none" stroke="#fff" stroke-width="1.500"/></svg></div>
+            <h4>Solutions</h4>
+            <p>For far away, behind the word mountains, far from the countries.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============ 6. Відгук ============ -->
+<section class="testimonial" id="contact">
+    <img src="img/office.jpg" alt="Офіс команди">
+    <blockquote>
+        <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.”</p>
+        <footer>
+            <img src="img/avatar.jpg" alt="James Wilson">
+            <div><strong>James Wilson</strong><span>CEO, Co-Founder</span></div>
+        </footer>
+    </blockquote>
+</section>
+
+</body>
+</html>
